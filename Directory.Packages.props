@@ -17,6 +17,10 @@
     <GlobalPackageReference Include="Roslynator.CodeFixes" Version="5.0.1" />
     <GlobalPackageReference Include="Roslynator.Refactorings" Version="5.0.1" />
   </ItemGroup>
+  <ItemGroup Label="Transitive security pins (GHSA-vmv3-wvjp-wqpj, via AWSSDK.CloudWatch)">
+    <PackageVersion Include="System.Formats.Cbor" Version="9.0.24" Condition="'$(TargetFramework)' == 'net8.0' Or '$(TargetFramework)' == 'net9.0'" />
+    <PackageVersion Include="System.Formats.Cbor" Version="10.0.15" Condition="'$(TargetFramework)' == 'net10.0'" />
+  </ItemGroup>
   <ItemGroup Label="Runtime dependencies">
     <PackageVersion Include="AWSSDK.CloudWatch" Version="4.0.107.5" />
     <PackageVersion Include="Elastic.Clients.Elasticsearch" Version="9.5.3" />
