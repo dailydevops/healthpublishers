@@ -516,9 +516,9 @@ public sealed class MicrosoftTeamsHealthCheckPublisherTests
         await publisher.PublishAsync(report, cancellationToken);
 
         // Assert
-        var details = JsonDocument
+        var details = JsonElement
             .Parse(factory.Handler.Requests[0].Body!)
-            .RootElement.GetProperty("attachments")[0]
+            .GetProperty("attachments")[0]
             .GetProperty("content")
             .GetProperty("body")[2]
             .GetProperty("text")
