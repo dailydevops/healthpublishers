@@ -2,6 +2,7 @@ namespace NetEvolve.HealthPublishers.Email;
 
 using System.Threading;
 using System.Threading.Tasks;
+using MailKit;
 using MailKit.Net.Smtp;
 using MimeKit;
 
