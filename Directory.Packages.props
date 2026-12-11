@@ -18,7 +18,7 @@
     <GlobalPackageReference Include="Roslynator.Refactorings" Version="5.0.1" />
   </ItemGroup>
   <ItemGroup Label="Runtime dependencies">
-    <PackageVersion Include="AWSSDK.CloudWatch" Version="4.1.2.2" />
+    <PackageVersion Include="AWSSDK.CloudWatch" Version="4.1.2.4" />
     <PackageVersion Include="Elastic.Clients.Elasticsearch" Version="9.5.3" />
     <PackageVersion Include="MailKit" Version="5.0.0" />
     <PackageVersion Include="Microsoft.ApplicationInsights" Version="3.2.0" />
