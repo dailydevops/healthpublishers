@@ -65,8 +65,8 @@
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <!-- NetEvolve.Extensions.TUnit 4.x dropped net8.0/net9.0; its netstandard2.0 fallback pulls System.Diagnostics.DiagnosticSource 11, which breaks the inbox System.Net.Http on those runtimes. -->
-    <PackageVersion Include="NetEvolve.Extensions.TUnit" Version="3.5.658" Condition="'$(TargetFramework)' == 'net8.0' Or '$(TargetFramework)' == 'net9.0'" />
-    <PackageVersion Include="NetEvolve.Extensions.TUnit" Version="4.0.0" Condition="'$(TargetFramework)' == 'net10.0'" />
+    <PackageVersion Include="NetEvolve.Extensions.TUnit" Version="4.0.28" Condition="'$(TargetFramework)' == 'net8.0' Or '$(TargetFramework)' == 'net9.0'" />
+    <PackageVersion Include="NetEvolve.Extensions.TUnit" Version="4.0.28" Condition="'$(TargetFramework)' == 'net10.0'" />
     <!-- OpenTelemetry 1.21 pulls System.Diagnostics.DiagnosticSource 11 on net8.0/net9.0, which breaks the inbox System.Net.Http on those runtimes. -->
     <PackageVersion Include="OpenTelemetry.Exporter.InMemory" Version="1.20.1" Condition="'$(TargetFramework)' == 'net8.0' Or '$(TargetFramework)' == 'net9.0'" />
     <PackageVersion Include="OpenTelemetry.Exporter.InMemory" Version="1.21.0" Condition="'$(TargetFramework)' == 'net10.0'" />
