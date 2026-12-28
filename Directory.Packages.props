@@ -19,7 +19,9 @@
   </ItemGroup>
   <ItemGroup Label="Runtime dependencies">
     <PackageVersion Include="AWSSDK.CloudWatch" Version="4.1.100.1" />
-    <PackageVersion Include="Elastic.Clients.Elasticsearch" Version="9.6.2" />
+    <!-- 9.6 pulls Elastic.Transport 2.x, whose connection handling fails with "Sockets ... invalid after a failed connection attempt" on net8.0/net9.0. -->
+    <PackageVersion Include="Elastic.Clients.Elasticsearch" Version="9.5.3" Condition="'$(TargetFramework)' == 'net8.0' Or '$(TargetFramework)' == 'net9.0'" />
+    <PackageVersion Include="Elastic.Clients.Elasticsearch" Version="9.6.2" Condition="'$(TargetFramework)' == 'net10.0'" />
     <PackageVersion Include="MailKit" Version="5.2.0" />
     <PackageVersion Include="Microsoft.ApplicationInsights" Version="3.2.0" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.1" Condition="'$(TargetFramework)' == 'net10.0'" />
