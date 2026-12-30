@@ -42,7 +42,7 @@
   <ItemGroup Label="Test dependencies">
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
-    <PackageVersion Include="NetEvolve.Extensions.TUnit" Version="4.0.0" />
+    <PackageVersion Include="NetEvolve.Extensions.TUnit" Version="4.0.28" />
     <PackageVersion Include="OpenTelemetry.Exporter.InMemory" Version="1.21.0" />
     <PackageVersion Include="Testcontainers" Version="4.17.0" />
     <PackageVersion Include="Testcontainers.Elasticsearch" Version="4.17.0" />
