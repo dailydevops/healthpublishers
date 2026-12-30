@@ -17,7 +17,4 @@
     <PackageReleaseNotes>$(PackageProjectUrl)/releases/</PackageReleaseNotes>
     <CopyrightYearStart>2026</CopyrightYearStart>
   </PropertyGroup>
-  <PropertyGroup>
-    <DisableRecommendedPackage>Meziantou.Analyzer</DisableRecommendedPackage>
-  </PropertyGroup>
 </Project>
