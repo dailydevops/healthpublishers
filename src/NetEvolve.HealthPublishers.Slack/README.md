@@ -119,7 +119,7 @@ When using an explicit name, the section key must match: `builder.AddSlackPublis
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - A Slack workspace with an [incoming webhook](https://api.slack.com/messaging/webhooks) configured for the target channel
 
 ## Related Packages

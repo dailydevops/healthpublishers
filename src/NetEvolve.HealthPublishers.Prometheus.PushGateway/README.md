@@ -147,7 +147,7 @@ The `job` and `instance` labels are not part of the exposition body - the Pushga
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - A running Prometheus Pushgateway instance
 
 ## Related Packages

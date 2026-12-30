@@ -116,7 +116,7 @@ When using an explicit name, the section key must match: `builder.AddOpenTelemet
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 
 ## Related Packages
 

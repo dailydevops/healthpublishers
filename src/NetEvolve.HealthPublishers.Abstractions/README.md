@@ -31,7 +31,7 @@ dotnet add package NetEvolve.HealthPublishers.Abstractions
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 
 ## Related Packages
 

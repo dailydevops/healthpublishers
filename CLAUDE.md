@@ -17,7 +17,7 @@ Run everything from the repository root (solution: `HealthPublishers.slnx`).
 - Run a single test (TUnit/Microsoft.Testing.Platform runner, pinned via `global.json`): pass a filter, e.g.
   `dotnet test tests/NetEvolve.HealthPublishers.Tests.Unit -- --treenode-filter "/*/*/SeqOptionsConfigureTests/*"`
 - Format code (required before committing): `dotnet csharpier format .`
-- Target frameworks are centrally defined in `Directory.Build.props` (`_ProjectTargetFrameworks` / `_TestTargetFrameworks`): net8.0, net9.0, net10.0. Inside Visual Studio, test TFMs collapse to net10.0 only.
+- Target frameworks are centrally defined in `Directory.Build.props` (`_ProjectTargetFrameworks` / `_TestTargetFrameworks`): net10.0, net11.0. Inside Visual Studio, test TFMs collapse to net10.0 only.
 
 There is no separate lint step outside of `csharpier format .` and the analyzers that run as part of `dotnet build` (see `Directory.Build.props`/`.editorconfig`).
 

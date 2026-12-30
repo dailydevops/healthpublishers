@@ -124,7 +124,7 @@ When using an explicit name, the section key must match: `builder.AddOpsgeniePub
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - An Opsgenie account and API key (integration key) with access to the Alert API
 
 ## Related Packages

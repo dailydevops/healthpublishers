@@ -133,7 +133,7 @@ When using an explicit name, the section key must match: `builder.AddAWSCloudWat
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - An AWS account with access to CloudWatch, or a CloudWatch-compatible service reachable via `ServiceUrl`
 
 ## Related Packages

@@ -135,7 +135,7 @@ When using an explicit name, the section key must match: `builder.AddSplunkPubli
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - A Splunk instance with the HTTP Event Collector (HEC) enabled and a valid HEC token
 
 ## Related Packages

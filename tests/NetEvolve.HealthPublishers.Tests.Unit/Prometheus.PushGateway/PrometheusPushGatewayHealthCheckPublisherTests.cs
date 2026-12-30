@@ -463,7 +463,7 @@ public sealed class PrometheusPushGatewayHealthCheckPublisherTests
         {
             // Every metric name gets exactly one TYPE line: families are grouped, never interleaved.
             _ = await Assert.That(metricNames.Distinct().Count()).IsEqualTo(metricNames.Length);
-            _ = await Assert.That(body.EndsWith('\n')).IsTrue();
+            _ = await Assert.That(body.AsSpan().EndsWith('\n')).IsTrue();
 
             // Every non-comment, non-empty line is either a HELP/TYPE line or is preceded (somewhere above) by
             // a TYPE line declaring its metric name.
@@ -477,7 +477,7 @@ public sealed class PrometheusPushGatewayHealthCheckPublisherTests
                     continue;
                 }
 
-                if (line.StartsWith('#'))
+                if (line.AsSpan().StartsWith('#'))
                 {
                     continue;
                 }

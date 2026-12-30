@@ -122,7 +122,7 @@ When using an explicit name, the section key must match: `builder.AddSeqPublishe
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - A reachable Seq server (v2020.x or later; any version exposing `/ingest/clef`)
 
 ## Related Packages

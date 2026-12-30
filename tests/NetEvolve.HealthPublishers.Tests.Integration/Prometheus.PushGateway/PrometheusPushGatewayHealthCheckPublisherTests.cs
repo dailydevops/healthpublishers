@@ -330,7 +330,7 @@ public sealed class PrometheusPushGatewayHealthCheckPublisherTests
 
         // The last-publish timestamp is excluded too: it is the current unix time and changes on every run.
         normalized = LastPublishTimestampLine.Replace(normalized, match =>
-            match.Value[..match.Value.LastIndexOf(' ')] + " <timestamp>"
+            match.Value[..match.Value.AsSpan().LastIndexOf(' ')] + " <timestamp>"
         );
 
         _ = await Verify(normalized).IgnoreParametersForVerified();

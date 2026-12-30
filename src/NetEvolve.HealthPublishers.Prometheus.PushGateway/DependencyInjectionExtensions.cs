@@ -103,10 +103,9 @@ public static class DependencyInjectionExtensions
         // HttpClient resolves relative request URIs against BaseAddress by replacing the last path segment,
         // so a ServerUrl without a trailing slash would otherwise drop part of the configured path.
 #pragma warning disable S1075 // Not a hardcoded endpoint - this normalizes the user-supplied ServerUrl.
-        client.BaseAddress =
-            serverUrl?.AbsoluteUri.EndsWith('/') == false
-                ? new Uri(serverUrl.AbsoluteUri + '/', UriKind.Absolute)
-                : serverUrl;
+        client.BaseAddress = serverUrl is { AbsoluteUri: not [.., '/'] }
+            ? new Uri(serverUrl.AbsoluteUri + '/', UriKind.Absolute)
+            : serverUrl;
 #pragma warning restore S1075
     }
 
