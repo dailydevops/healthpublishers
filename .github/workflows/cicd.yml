@@ -32,7 +32,7 @@ jobs:
   all:
     if: github.run_id != 1
     name: Build & Tests
-    uses: dailydevops/pipelines/.github/workflows/build-dotnet-single.yml@b7098a793d45c0617437b45c398165b5c95b241b # 2.11.4
+    uses: dailydevops/pipelines/.github/workflows/build-dotnet-single.yml@980cc869c52e2c9890c636a39ef1ef3e2c56a8c1 # 2.12.0
     with:
       dotnetLogging: ${{ inputs.dotnet-logging }}
       dotnetVersion: ${{ vars.NE_DOTNET_TARGETFRAMEWORKS }}
