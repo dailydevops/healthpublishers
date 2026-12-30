@@ -134,7 +134,7 @@ When using an explicit name, the section key must match: `builder.AddElasticsear
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - An Elasticsearch cluster reachable over HTTP or HTTPS
 
 ## Related Packages

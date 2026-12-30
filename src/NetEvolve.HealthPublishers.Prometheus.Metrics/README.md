@@ -148,7 +148,7 @@ When using an explicit name, the section key must match: `builder.AddPrometheusM
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - The `prometheus-net.AspNetCore` package (or equivalent), wired up in the consuming application, to actually expose the registry via a `/metrics` endpoint
 
 ## Related Packages

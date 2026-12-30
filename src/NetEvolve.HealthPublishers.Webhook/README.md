@@ -150,7 +150,7 @@ A non-`2xx` response causes `PublishAsync` to throw, consistent with the other `
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - An HTTP endpoint capable of receiving a `POST` request with a JSON body
 
 ## Related Packages

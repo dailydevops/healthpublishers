@@ -92,9 +92,8 @@ We try to support the LTS and STS versions of .NET ([.NET Support Policy](https:
 | -------------------------------- | :--------------------- |
 | **.NET Standard**                | :x: No                 |
 | **.NET 7.0 or earlier versions** | :x: No                 |
-| **.NET 8.0**                     | :white_check_mark: Yes |
-| **.NET 9.0**                     | :white_check_mark: Yes |
 | **.NET 10.0**                    | :white_check_mark: Yes |
+| **.NET 11.0**                    | :white_check_mark: Yes |
 
 Why did we choose this approach? Because we want to be able to take advantage of the latest language features of the .NET platform and the performance gains that come with them. We know that not all of our NuGet packages will gain performance from this, but this is our general strategy and nobody knows what the future will bring.
 

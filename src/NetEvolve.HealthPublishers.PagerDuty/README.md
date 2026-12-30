@@ -120,7 +120,7 @@ When using an explicit name, the section key must match: `builder.AddPagerDutyPu
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - A PagerDuty account and an Events API v2 integration/routing key
 
 ## Related Packages

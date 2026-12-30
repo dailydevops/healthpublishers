@@ -118,7 +118,7 @@ When using an explicit name, the section key must match: `builder.AddApplication
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - An Azure Application Insights resource and its connection string
 
 ## Related Packages

@@ -124,7 +124,7 @@ When using an explicit name, the section key must match: `builder.AddDatadogPubl
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - A Datadog account and API key with access to the Events API
 
 ## Related Packages

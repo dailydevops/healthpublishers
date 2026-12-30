@@ -136,7 +136,7 @@ When using an explicit name, the section key must match: `builder.AddMicrosoftTe
 
 ## Requirements
 
-- .NET 8.0 or higher
+- .NET 10.0 or higher
 - A Microsoft Teams incoming webhook, or a Power Automate workflow configured to receive Adaptive Cards
 
 ## Related Packages
