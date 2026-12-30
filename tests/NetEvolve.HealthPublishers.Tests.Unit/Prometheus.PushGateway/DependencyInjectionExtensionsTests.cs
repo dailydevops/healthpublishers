@@ -226,4 +226,23 @@ public sealed class DependencyInjectionExtensionsTests
         // Assert
         _ = await Assert.That(client.BaseAddress).IsNull();
     }
+
+    [Test]
+    public async Task ConfigureHttpClient_WhenServerUrlHasPathWithoutTrailingSlash_AppendsTrailingSlash()
+    {
+        // Arrange
+        const string? name = "Test";
+        var services = new ServiceCollection();
+        _ = services.Configure<PrometheusPushGatewayOptions>(name, options =>
+            options.ServerUrl = new Uri("https://pushgateway.example.com/prefix")
+        );
+        var provider = services.BuildServiceProvider();
+        using var client = new HttpClient();
+
+        // Act
+        DependencyInjectionExtensions.ConfigureHttpClient(name, provider, client);
+
+        // Assert
+        _ = await Assert.That(client.BaseAddress).IsEqualTo(new Uri("https://pushgateway.example.com/prefix/"));
+    }
 }
