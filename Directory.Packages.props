@@ -51,7 +51,7 @@
     <PackageVersion Include="TUnit" Version="1.96.0" />
     <PackageVersion Include="TUnit.Mocks" Version="1.96.0" />
     <PackageVersion Include="TUnit.Mocks.Http" Version="1.96.0" />
-    <PackageVersion Include="Verify.TUnit" Version="33.9.4" />
+    <PackageVersion Include="Verify.TUnit" Version="33.10.0" />
   </ItemGroup>
   <ItemGroup>
     <!-- Transitive pin: versions below 10.0.16 have known high severity advisories -->
